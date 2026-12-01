@@ -21,7 +21,7 @@ with open("P3 queries.sql", "r", encoding="utf-8") as file:
 # Split the file into individual SQL statements
 statements = [
     statement.strip()
-    for statement in sql_script.split(";")
+    sqlite3.complete_statement()
     if statement.strip()
 ]
 
